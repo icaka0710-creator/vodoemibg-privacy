@@ -10,18 +10,19 @@
   h1 { font-size: 1.5em; color: #0b6e8a; margin-bottom: 0.2em; }
   h2 { font-size: 1.15em; color: #0b6e8a; margin-top: 1.6em; }
   .muted { color: #666; font-size: 0.9em; }
+  a { color: #0b6e8a; }
   table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
   th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
   th { background: #f2f7f9; }
   @media (prefers-color-scheme: dark) {
-    body { background: #121212; color: #e6e6e6; } h1, h2 { color: #7cc7dd; }
+    body { background: #121212; color: #e6e6e6; } h1, h2, a { color: #7cc7dd; }
     th { background: #1f2a2e; } th, td { border-color: #333; } .muted { color: #aaa; }
   }
 </style>
 </head>
 <body>
 <h1>Privacy Policy – “Vodoemi BG”</h1>
-<p class="muted">Effective from 26 November 2026. <a href="index.html">Български</a></p>
+<p class="muted">Effective from 1 December 2026. <a href="index.html">Български</a></p>
 
 <p>“Vodoemi BG” is a free app for anglers – a map of Bulgarian waters, fish species, navigation, comments
 and photos. This policy explains what data is processed, why, and what your rights are. The app
@@ -39,14 +40,16 @@ your own content.</p>
 <p><b>Sign in with Google (optional).</b> If you choose “Sign in with Google”, the anonymous account is
 linked to your Google account. Firebase Authentication then stores the email, name and identifier of
 the Google account so that you can sign in again on another phone. Your email is <b>not shown</b> to
-other users. You can sign out at any time from “👤 Account &amp; data”.</p>
+other users. On your first Google sign-in the app administrator receives a notification and an email
+with the account name and email – only to know about new users; they are not passed on to anyone else.
+You can sign out at any time from “👤 Account &amp; data”.</p>
 
 <h2>2. What data is processed</h2>
 <table>
   <tr><th>Data</th><th>When and why</th><th>Who sees it</th></tr>
   <tr><td>Precise location (GPS)</td>
       <td>Only if you allow access. Used on the phone to show where you are on the map.
-          <b>It is not stored on our servers.</b></td>
+          <b>It is not stored on our servers.</b> The last location (rounded to ~100 m) is kept for up to 3 days only on the phone – for “near you” the next time the app opens; it is deleted with the app data.</td>
       <td>Only you. With “Navigate”, the water's location (not yours) is passed to the map app you choose (Google Maps, Waze, etc.).</td></tr>
   <tr><td>Name (nickname)</td>
       <td>Optional, when you write a comment or upload a photo. You can leave it empty – then
