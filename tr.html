@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vodoemi BG – Gizlilik Politikası</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.55; color: #1b1b1b;
+         background: #fff; margin: 0 auto; max-width: 760px; padding: 16px; }
+  h1 { font-size: 1.5em; color: #0b6e8a; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15em; color: #0b6e8a; margin-top: 1.6em; }
+  .muted { color: #666; font-size: 0.9em; }
+  a { color: #0b6e8a; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
+  th, td { border: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f2f7f9; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e6e6e6; } h1, h2, a { color: #7cc7dd; }
+    th { background: #1f2a2e; } th, td { border-color: #333; } .muted { color: #aaa; }
+  }
+</style>
+</head>
+<body>
+<h1>Gizlilik Politikası – “Vodoemi BG”</h1>
+<p class="muted">1 Aralık 2026’dan itibaren geçerlidir.</p>
+<p class="muted"><a href="index.html">Български</a> · <a href="en.html">English</a> · <a href="ro.html">Română</a> · <a href="de.html">Deutsch</a> · <a href="fr.html">Français</a> · <a href="ru.html">Русский</a> · <b>Türkçe</b></p>
+
+<p>“Vodoemi BG”, balıkçılar için ücretsiz bir uygulamadır – Bulgaristan sularının haritası, balık türleri, yol tarifi, yorumlar
+ve fotoğraflar. Bu politika hangi verilerin işlendiğini, neden işlendiğini ve haklarınızın neler olduğunu açıklar. Uygulama
+<b>reklam göstermez, davranışsal analiz hizmetleri kullanmaz – yalnızca anonim çökme raporları – ve verileri reklamverenlere satmaz veya paylaşmaz</b>.</p>
+
+<p><b>Veri sorumlusu:</b> “Vodoemi BG” uygulamasının geliştiricisi, iletişim e-postası:
+<a href="mailto:icaka0710@gmail.com"><b>icaka0710@gmail.com</b></a>.</p>
+
+<h2>1. Kayıt gerekmez</h2>
+<p>Kayıt, e-posta veya telefon numarası gerekmez. İlk kez bir yorum veya fotoğraf paylaştığınızda uygulama
+Firebase Authentication’da (Google) <b>anonim bir hesap</b> oluşturur. Bu, ad, e-posta veya başka kişisel bilgi içermeyen
+rastgele bir tanımlayıcıdır (UID) ve yalnızca kendi içeriğinizi silebilmeniz
+için kullanılır.</p>
+
+<p><b>Google ile giriş (isteğe bağlı).</b> “Google ile giriş yap”ı seçerseniz anonim hesap
+Google hesabınıza bağlanır. Firebase Authentication o zaman başka bir telefonda yeniden giriş yapabilmeniz için
+Google hesabının e-postasını, adını ve tanımlayıcısını saklar. E-postanız diğer kullanıcılara <b>gösterilmez</b>.
+İlk Google girişinizde uygulama yöneticisi, yalnızca yeni kullanıcılardan haberdar olmak için hesap adı ve e-postasını içeren
+bir bildirim ve e-posta alır; bunlar başka kimseye aktarılmaz.
+İstediğiniz zaman “👤 Hesap ve veriler”den çıkış yapabilirsiniz.</p>
+
+<h2>2. Hangi veriler işlenir</h2>
+<table>
+  <tr><th>Veri</th><th>Ne zaman ve neden</th><th>Kim görür</th></tr>
+  <tr><td>Kesin konum (GPS)</td>
+      <td>Yalnızca erişime izin verirseniz. Haritada nerede olduğunuzu göstermek için telefonda kullanılır.
+          <b>Sunucularımızda saklanmaz.</b> Son konum (~100 m’ye yuvarlanmış) yalnızca telefonda 3 güne kadar tutulur – uygulama bir sonraki açıldığında “yakınınızda” için; uygulama verileriyle birlikte silinir.</td>
+      <td>Yalnızca siz. “Yol tarifi” ile suyun konumu (sizinki değil) seçtiğiniz harita uygulamasına (Google Haritalar, Waze vb.) aktarılır.</td></tr>
+  <tr><td>Ad (takma ad)</td>
+      <td>İsteğe bağlı, bir yorum yazdığınızda veya fotoğraf yüklediğinizde. Boş bırakabilirsiniz – o zaman
+          “Anonim balıkçı” gösterilir.</td><td>Tüm kullanıcılar</td></tr>
+  <tr><td>Yorumlar, “Tutulan balık” ve fotoğrafların altındaki hızlı yanıtlar (👍 Aferin! vb.)</td><td>Paylaştığınızda. Hızlı yanıt, “Adınız” alanındaki adınızı da saklar.</td><td>Tüm kullanıcılar</td></tr>
+  <tr><td>Fotoğraflar</td>
+      <td>Yüklediğinizde. Fotoğraf küçültülür ve kamera GPS’i dahil <b>meta verileri (EXIF)
+          yüklemeden önce kaldırılır</b>.</td><td>Tüm kullanıcılar</td></tr>
+  <tr><td>Av yeri</td>
+      <td><b>Yalnızca kendiniz</b> haritada işaretlerseniz. İşaretlenmiş nokta olmadan konumunuz
+          yayınlanmaz.</td><td>Tüm kullanıcılar</td></tr>
+  <tr><td>Anonim tanımlayıcı (UID) ve paylaşım zamanı</td>
+      <td>Her yorum, fotoğraf, hızlı yanıt ve bildirimle saklanır – silme ve kötüye kullanımı önleme için.</td>
+      <td>Diğer kullanıcılara gösterilmez</td></tr>
+  <tr><td>Uygulamayla ilgili bir sorunu bildirimi (☰ Diğer → 🛠️)</td>
+      <td>Kategori, metniniz, isteğe bağlı olarak yanıt için e-posta veya telefon, isteğe bağlı olarak uygulama sürümü ve telefon
+      modeli, dil ve UID’niz. Yalnızca “Gönder”e dokunduğunuzda gönderilir. Yönetici yanıt verirse yanıt
+      bildirimle birlikte saklanır (☰ Diğer → 📨 Bildirimlerim).</td>
+      <td>Uygulama yöneticileri ve siz (bildirimleriniz ve yanıtlar)</td></tr>
+  <tr><td>“🎯 Doğru tahmin ettik mi?” – koşullar puanı hakkındaki yanıt</td>
+      <td>Su, gün, 0–100 puanı ve neyden oluştuğu, yanıtınız (“Aşağı yukarı doğru”, “Daha iyiydi”,
+      “Daha kötüydü”), avlanma yöntemi, o gün kaydettiğiniz av sayısı (yalnızca sayı), dil,
+      uygulama sürümü ve UID’niz. Kesin konum ve ad yok. Yalnızca yanıt verdiğinizde gönderilir; “Gitmedim”
+      gönderilmez. Yalnızca puanı iyileştirmek için kullanılır.</td>
+      <td>Yalnızca uygulama yöneticileri ve siz</td></tr>
+  <tr><td>Şikâyetler (“Bildir”)</td>
+      <td>Neden, bildirilen içerikten kısa bir alıntı ve UID’niz.</td>
+      <td>Yalnızca uygulama yöneticileri</td></tr>
+  <tr><td>“Ne vuruyor”</td>
+      <td>Bir yorumda “Tutulan balık”ı doldurduğunuzda tür, su (koordinatları) ve
+          zaman son 7 günün ortak av listesinde görünür.</td><td>Tüm kullanıcılar</td></tr>
+  <tr><td>Ayın sıralaması</td>
+      <td>Yalnızca günlükten bir avı yorum olarak paylaşırsanız (“📤 → Yorum olarak yayınla”): girdiğiniz ad,
+          tür, ağırlık, su ve zaman ayın en ağır avları sıralamasına katılır.</td>
+      <td>Tüm kullanıcılar</td></tr>
+  <tr><td>Balıkçıların eklediği yerler</td>
+      <td>Bir yer eklediğinizde (avlanma noktası, tekne indirme yeri, otopark veya ücretli su): girdiğiniz ad ve açıklama,
+          haritadaki nokta, adınız ve – ücretli su için – ücret, çalışma saatleri ve telefon.
+          <b>Kişisel telefon girmeyin</b> – alan suyun işletmecisinin telefonu içindir.</td>
+      <td>Tüm kullanıcılar</td></tr>
+  <tr><td>Av günlüğü</td>
+      <td>Kaydettikleriniz (balık, ağırlık, yem, notlar, fotoğraflar). Her kayıt, su için tahminden hava
+          koşullarını (sıcaklık, basınç, rüzgâr) otomatik alır. Sudaysanız (5 km içinde) ve telefonun son 15 dakikadan bir konumu varsa <b>avın tam yeri</b> de kaydedilir – haritada görebilmeniz için (“📒 Avlarım”); aksi hâlde suyun noktası kaydedilir. Telefonda saklanır. <b>Yalnızca Google ile
+          giriş yaparsanız</b>, telefon değiştirdiğinizde kaybolmaması için Firebase’deki özel alanınızda da tutulur
+          – yalnızca hesabınız erişebilir. “💾 Yedek” ile günlük (fotoğraflar ve yerlerle) seçtiğiniz yere bir dosya olarak kaydedilir.</td><td>Yalnızca siz</td></tr>
+  <tr><td>Favori sular ve hatırlatıcılar</td>
+      <td>Favoriler, balık avlama izninizin tarihi ve bildirim ayarları. Yalnızca telefonda saklanır;
+          bildirimler telefonun kendisinde hesaplanır.</td><td>Yalnızca siz</td></tr>
+  <tr><td>Telefon takvimi (yasaklar)</td>
+      <td>Yalnızca “📅 Av yasakları telefon takvimine”ye dokunur ve takvim izni verirseniz: uygulama yaklaşan yasakları
+          telefonun takvimine etkinlik olarak ekler ve yalnızca kendi eklediği etkinlikleri okur ve siler. Bize hiçbir şey gönderilmez; takvim
+          bir hesapla (örn. Google) eşitleniyorsa etkinlikler diğerleri gibi oraya gider.</td><td>Yalnızca siz</td></tr>
+  <tr><td>Kişisel rekorlar, gezi kontrol listesi, engellenen kullanıcılar</td>
+      <td>Yalnızca telefonda hesaplanır ve saklanır.</td><td>Yalnızca siz</td></tr>
+  <tr><td>Kaçak avcılık bildirimi</td>
+      <td>Uygulama <b>hiçbir şey saklamaz veya göndermez</b>. “IARA'ya gönder” yalnızca Gmail’de bir e-posta hazırlar
+          (ihlal türü, açıklama, su, isteğe bağlı olarak konumunuz ve bir fotoğraf) – e-posta
+          ancak kendi hesabınızdan gönderdiğinizde gider. “112’yi ara” yalnızca numarayla arama ekranını
+          açar.</td><td>Siz ve IARA (e-postayı gönderirseniz)</td></tr>
+  <tr><td>Telefondaki ayarlar ve önbellek</td>
+      <td>Seçilen harita katmanı, dil, girilen ad, önbellekteki sular, harita parçaları ve balık fotoğrafları.
+          Cihazda kalırlar.</td><td>Yalnızca siz</td></tr>
+</table>
+
+<h2>3. Hukuki dayanak</h2>
+<p>Paylaşılan içerik, onayınıza (“Yayınla” / “Fotoğraf ekle” eylemi) dayanarak ve
+talep ettiğiniz hizmeti sağlamak için işlenir. Konum yalnızca Android’de açık izin verildikten sonra kullanılır; bu izni
+telefon ayarlarından istediğiniz zaman geri alabilirsiniz.</p>
+
+<h2>4. Harici hizmetler</h2>
+<p>Uygulama çalışmak için aşağıdaki hizmetlere bağlanır. Bunlar, her web sayfasında olduğu gibi,
+cihazın IP adresini alır:</p>
+<ul>
+  <li><b>Google Firebase</b> (Authentication, Cloud Firestore, Cloud Storage) – yorumların,
+      fotoğrafların ve bildirimlerin saklanması. <a href="https://firebase.google.com/support/privacy">Firebase gizliliği</a>.</li>
+  <li><b>Google Play konum hizmetleri</b> – telefonun konumunun belirlenmesi.</li>
+  <li><b>OpenStreetMap, OpenTopoMap, OSM France</b> – harita görüntüleri (parçalar).</li>
+  <li><b>Overpass API (OpenStreetMap)</b> – elle yenilemede su listesi.</li>
+  <li><b>Google Haberler (news.google.com)</b> – “Ana sayfa”daki balıkçılık haber başlıkları; yalnızca arama
+      isteğini (ve IP adresinizi) alır, sizinle ilgili veri almaz. Makaleler yayıncıların sitelerinde açılır.</li>
+  <li><b>Vikipedi / Wikimedia Commons</b> – balık türlerinin ve suların fotoğrafları.</li>
+  <li><b>Google Haritalar (Places API)</b> – yalnızca “📍 Yakınımdaki sular”da “🔎 Google Haritalar'dan daha fazla mağaza”a dokunduğunuzda: arama
+      alanı (yaklaşık konumunuz ve yarıçap) balıkçılık dükkânlarını bulmak için gönderilir. Sonuçlar saklanmaz.
+      <a href="https://policies.google.com/privacy">Google gizlilik politikası</a>.</li>
+  <li><b>Open-Meteo (open-meteo.com)</b> – hava tahmini; yalnızca suların koordinatlarını alır
+      (“Koşullar” puanı ve nehir debisi için de). Ana sayfadaki “Bulunduğunuz yerde hava” için
+      konumunuzu yaklaşık 10 km’ye yuvarlanmış olarak alır – kesin konumu değil.</li>
+  <li><b>IARA (iara.government.bg)</b> – kurallar bölümündeki haberler.</li>
+  <li><b>GitHub (raw.githubusercontent.com)</b> – Çevre Bakanlığı bülteninden baraj seviyeleri;
+      sizinle ilgili veri olmadan ortak bir dosya indirilir.</li>
+  <li><b>Gmail / e-posta uygulaması</b> – yalnızca “Kaçak avcılığı bildir” için, e-postayı kendiniz gönderdiğinizde.</li>
+  <li><b>“👥 Arkadaş grupları”</b> – yalnızca bir grup oluşturur veya bir gruba katılırsanız: grubun adı, orada gösterdiğiniz ad, anonim tanımlayıcınız ve orada kendinizin paylaştıkları – <b>tam yerli</b> avlar (koordinatlar; orada “📤 Yeni avlarımı paylaş”ı kapatmadıkça günlükteki yeni avlar gruba otomatik paylaşılır), mesajlar, notlu ortak sular ve “📍 Buradayım” (su ve ne zamana kadar orada olduğunuz; seçilen süreden sonra otomatik silinir), gezi önerileri ve bunlara verilen yanıtlar. <b>Yalnızca grubun üyeleri</b> (en fazla 20 kişi) görebilir ve Firebase’de (Google Cloud) saklanır. Yalnızca davet koduyla katılınabilir. Ayrıldığınızda gruptaki içeriğiniz silinir; kurucu bir üyeyi çıkarabilir ve grubu içindeki her şeyle silebilir; “Hesabı ve verileri sil” gruplarınızı siler ve sizi diğer gruplardan çıkarır.</li>
+  <li><b>“🎣 Şu an vuruyor mu?”</b> – yanıtınız (“👍 Vuruyor” / “👎 Vurmuyor”), su, saat ve anonim tanımlayıcınız; konum ve ad olmadan. Diğerleri yalnızca son 3 saatteki yanıt sayısını görür. Tekrar dokunmak yanıtınızı kaldırır.</li>
+  <li><b>“🔍 Balığı tanı” (Google Gemini)</b> – yalnızca düğmeye dokunduğunuzda: av fotoğrafı (1024 piksele küçültülmüş) uygulamanın bulut işlevi (Google Cloud, Belçika) üzerinden Google Cloud’daki (Vertex AI) Gemini modeline gider ve model balık türünü döndürür. Fotoğraf uygulamanın sunucusunda saklanmaz ve Google onu modellerini eğitmek için kullanmaz. Günde 15 tanıma sınırı için anonim tanımlayıcınızı ve tarihi içeren bir sayaç tutulur. <a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Vertex AI’daki veriler</a>.</li>
+  <li><b>Firebase Crashlytics (Google)</b> – yalnızca uygulama çökerse: hatanın teknik ayrıntıları (koddaki yer, telefon modeli, Android ve uygulama sürümü) ve anonim bir kurulum tanımlayıcısı. Ad, e-posta, konum, fotoğraf veya yorum yok. 90 güne kadar saklanır ve yalnızca hataları düzeltmek için kullanılır. <a href="https://firebase.google.com/support/privacy">Firebase gizliliği</a>.</li>
+  <li><b>Navigasyon uygulaması</b> (örn. Google Haritalar) – “Yol tarifi” ile suyun koordinatlarını alır.</li>
+  <li><b>“📨 Bir arkadaşını davet et”</b> – bağlantı yalnızca suyun adını ve koordinatlarını, günü ve saati içerir; onu
+      kendiniz gönderirsiniz (Viber, Messenger vb.). Bu sitede (GitHub Pages) hiçbir şey saklamayan bir sayfa açar.</li>
+  <li><b>“📍 Nerede olduğumu gönder”</b> – o anki kesin konumunuz Google Haritalar bağlantılı bir metne konur; bu metni
+      istediğiniz kişiye kendiniz gönderirsiniz. Uygulama onu saklamaz ve kendiliğinden hiçbir yere göndermez.</li>
+</ul>
+
+<h2>5. Saklama ve silme</h2>
+<ul>
+  <li>Yorumlar, fotoğraflar ve yerler siz veya bir yönetici silene kadar saklanır.</li>
+  <li>Kendi yorumunuzu, fotoğrafınızı veya yerinizi uygulamadaki silme düğmesiyle silebilirsiniz.</li>
+  <li><b>Hesabınızı ve tüm verileri silme:</b> uygulamada <b>☰ Diğer → 👤 Hesap ve veriler →
+      🗑️ Hesabı ve tüm verileri sil</b>i açın. Şunlar hemen ve kalıcı olarak silinir: tüm
+      yorumlarınız ve fotoğraflarınız (dosyalar dahil), bildirilen avlar ve sıralama kayıtları, eklediğiniz
+      yerler, gönderdiğiniz şikâyetler, “Doğru tahmin ettik mi?” yanıtlarınız, buluttaki av günlüğü ve fotoğrafları, hesabın kendisi ve telefondaki tüm uygulama
+      verileri. Hiçbir şey bir yedekte tutulmaz.</li>
+  <li>Uygulama artık yüklü değilse silmeyi şu web sayfasından
+      <a href="https://icaka0710-creator.github.io/vodoemibg-privacy/delete-account.html">https://icaka0710-creator.github.io/vodoemibg-privacy/delete-account.html</a> veya iletişim e-postasıyla isteyin – 30 gün içinde tamamlarız.</li>
+  <li>Anonim hesap kuruluma bağlıdır. Google ile giriş yapmadan kaldırdıktan sonra uygulama
+      eski içeriğinizi tanıyamaz – bu durumda isteğinize su, tarih ve metni ekleyin.</li>
+  <li>İçerik şikâyetleri bir yönetici inceledikten sonra silinir. Uygulamayla ilgili bir sorunu bildirimleri (varsa yanıtla birlikte) yönetici silene veya bildiren kişi hesabını silene kadar saklanır.</li>
+  <li>Telefondaki veriler, uygulamanın verilerini temizlediğinizde veya uygulamayı kaldırdığınızda silinir.</li>
+</ul>
+
+<h2>6. Haklarınız</h2>
+<p>Genel Veri Koruma Tüzüğü (GDPR) kapsamında erişim, düzeltme,
+silme, işlemeyi kısıtlama, itiraz ve onayı geri çekme haklarına sahipsiniz. Haklarınızı kullanmak için
+<a href="mailto:icaka0710@gmail.com"><b>icaka0710@gmail.com</b></a> adresine yazın. Bulgaristan
+<a href="https://www.cpdp.bg">Kişisel Verilerin Korunması Komisyonu</a>’na şikâyette bulunma hakkınız vardır.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Uygulama, 14 yaşından küçük çocukların ebeveyn onayı olmadan içerik paylaşması için tasarlanmamıştır. Bir çocuğun
+kişisel bilgi paylaştığını düşünüyorsanız bize yazın, silelim.</p>
+
+<h2>8. Moderasyon ve engelleme</h2>
+<p>Her yorum, fotoğraf ve yer bildirilebilir (“🚩 Bildir”); bir yönetici şikâyetleri inceler ve
+uygunsuz içeriği kaldırır. Ayrıca <b>bir kullanıcıyı engelleyebilirsiniz</b> – yorumları, fotoğrafları, yerleri ve avları
+o zaman telefonunuzda gizlenir. Engel listesi yalnızca telefonda saklanır ve
+“👤 Hesap ve veriler”den yönetilir.</p>
+
+<h2>9. Güvenlik</h2>
+<p>Tüm hizmetlere bağlantılar şifrelidir (HTTPS). Firebase erişim kuralları silmeye yalnızca
+içeriğin yazarı veya bir yönetici için izin verir.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politika değişirse yeni sürüm aynı adreste ve uygulamada, üstte
+güncellenmiş bir tarihle yayımlanır.</p>
+</body>
+</html>
