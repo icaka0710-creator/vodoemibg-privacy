@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Datenschutzerklärung – „Vodoemi BG“</h1>
-<p class="muted">Gültig ab 1. Dezember 2026.</p>
+<p class="muted">Gültig ab 14. Dezember 2026.</p>
 <p class="muted"><a href="index.html">Български</a> · <a href="en.html">English</a> · <a href="ro.html">Română</a> · <b>Deutsch</b> · <a href="fr.html">Français</a> · <a href="ru.html">Русский</a> · <a href="tr.html">Türkçe</a></p>
 
 <p>„Vodoemi BG“ ist eine kostenlose App für Angler – eine Karte bulgarischer Gewässer, Fischarten, Navigation, Kommentare
@@ -132,6 +132,7 @@ jeder Webseite:</p>
   <li><b>Google News (news.google.com)</b> – die Angelnachrichten auf „Start“; erhält nur die Suchanfrage
       (und deine IP-Adresse), keine Daten über dich. Artikel öffnen sich auf den Seiten der Verlage.</li>
   <li><b>Wikipedia / Wikimedia Commons</b> – Fotos von Fischarten und Gewässern.</li>
+  <li><b>EOX (tiles.maps.eox.at)</b> – die Satellitenansicht eines Gewässers (Sentinel-2 cloudless 2016), wenn es kein Foto gibt; erhält nur, welche Kartenkacheln gebraucht werden (um das Gewässer), keine Daten über dich.</li>
   <li><b>Google Maps (Places API)</b> – nur wenn du in „📍 Gewässer in der Nähe“ auf „🔎 Weitere Läden aus Google Maps“ tippst: das Suchgebiet
       (dein ungefährer Standort und der Radius) wird gesendet, um Angelläden zu finden. Die Ergebnisse werden nicht gespeichert.
       <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</li>
@@ -146,6 +147,8 @@ jeder Webseite:</p>
   <li><b>„🎣 Beißen sie gerade?“</b> – deine Antwort („👍 Es beißt“ / „👎 Beißt nicht“), das Gewässer, die Uhrzeit und deine anonyme Kennung, ohne Standort und ohne Namen. Andere sehen nur die Anzahl der Antworten der letzten 3 Stunden. Ein erneuter Tipp entfernt deine Antwort.</li>
   <li><b>„🛣️ Anfahrt“</b> – deine Antwort zum Weg zum Wasser (Asphalt, Feldweg, nur Geländewagen oder zu Fuß), ob man parken kann und wie weit man läuft, das Gewässer, die Uhrzeit und deine anonyme Kennung, ohne Standort, ohne Namen und ohne freien Text. Andere sehen nur die Zusammenfassung. Du kannst deine Antwort jederzeit ändern oder entfernen.</li>
   <li><b>Firebase Cloud Messaging (Google) – „🔔 Benachrichtigen, wenn ein Freund einen Fisch fängt“</b> – nur solange du in einer Gruppe bist: die Benachrichtigungskennung des Telefons (FCM-Token), deine anonyme Kennung, die Sprache der App und welche Gruppen du stummgeschaltet hast. Bei einem neuen Fang in der Gruppe sendet die Cloud-Funktion eine Benachrichtigung an die Telefone der anderen Mitglieder (Art, Gewicht, Gewässer, Name des Autors und der Gruppe). Der Eintrag wird entfernt, sobald du alle Gruppen verlässt oder dein Konto löschst.</li>
+  <li><b>Firebase Cloud Messaging (Google) – „💬 Neues von Lieblingsgewässern“</b> – nur wenn du es einschaltest (☰ Mehr → 🔔 Benachrichtigungen): die Benachrichtigungskennung des Telefons (FCM-Token), deine anonyme Kennung, die App-Sprache und die Liste deiner Lieblingsgewässer (nur ihre Kennungen). Bei einem neuen Kommentar oder Foto von einem solchen Gewässer sendet die Cloud-Funktion eine Benachrichtigung (das Gewässer, der Name des Autors und der Anfang des Kommentars). Der Eintrag wird entfernt, sobald du die Benachrichtigung ausschaltest oder dein Konto löschst.</li>
+  <li><b>„👤 Angler gerade hier“</b> – wenn du „🎣 Ich bin am Wasser“ öffnest: das Gewässer, deine anonyme Kennung und bis wann der Check-in gilt (bis „Bin zu Hause“, höchstens 6 Stunden), ohne Standort und ohne Namen. Andere sehen nur die Anzahl der Angler am Gewässer.</li>
   <li><b>„🔍 Fisch erkennen“ (Google Gemini)</b> – nur wenn du den Knopf tippst: das Fangfoto (auf 1024 Pixel verkleinert) geht über die Cloud-Funktion der App (Google Cloud, Belgien) an das Gemini-Modell in Google Cloud (Vertex AI), das die Fischart zurückgibt. Das Foto wird nicht auf dem Server der App gespeichert, und Google nutzt es nicht zum Training seiner Modelle. Für das Limit von 15 Erkennungen pro Tag wird ein Zähler mit deiner anonymen Kennung und dem Datum gespeichert. <a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Daten in Vertex AI</a>.</li>
   <li><b>Firebase Crashlytics (Google)</b> – nur wenn die App abstürzt: technische Details des Fehlers (die Stelle im Code, Telefonmodell, Android- und App-Version) und eine anonyme Installationskennung. Kein Name, keine E-Mail, kein Standort, keine Fotos oder Kommentare. Bis zu 90 Tage aufbewahrt und nur zur Fehlerbehebung genutzt. <a href="https://firebase.google.com/support/privacy">Datenschutz bei Firebase</a>.</li>
   <li><b>Navigations-App</b> (z. B. Google Maps) – erhält bei „Navigation“ die Koordinaten des Gewässers.</li>

@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Politique de confidentialité – « Vodoemi BG »</h1>
-<p class="muted">En vigueur à partir du 1er décembre 2026.</p>
+<p class="muted">En vigueur à partir du 14 décembre 2026.</p>
 <p class="muted"><a href="index.html">Български</a> · <a href="en.html">English</a> · <a href="ro.html">Română</a> · <a href="de.html">Deutsch</a> · <b>Français</b> · <a href="ru.html">Русский</a> · <a href="tr.html">Türkçe</a></p>
 
 <p>« Vodoemi BG » est une application gratuite pour les pêcheurs – une carte des eaux bulgares, des espèces de poissons, l’itinéraire, des commentaires
@@ -132,6 +132,7 @@ toute page web :</p>
   <li><b>Google Actualités (news.google.com)</b> – les titres d’actualité pêche sur « Accueil » ; reçoit seulement la requête
       de recherche (et votre adresse IP), aucune donnée vous concernant. Les articles s’ouvrent sur les sites des éditeurs.</li>
   <li><b>Wikipédia / Wikimedia Commons</b> – photos d’espèces de poissons et de plans d’eau.</li>
+  <li><b>EOX (tiles.maps.eox.at)</b> – la vue satellite d’un plan d’eau (Sentinel-2 cloudless 2016) quand il n’y a pas de photo ; reçoit seulement les tuiles de carte nécessaires (autour du plan d’eau), aucune donnée sur vous.</li>
   <li><b>Google Maps (Places API)</b> – seulement quand vous touchez « 🔎 Plus de magasins depuis Google Maps » dans « 📍 Plans d’eau proches » : la zone
       de recherche (votre position approximative et le rayon) est envoyée pour trouver des magasins de pêche. Les résultats ne sont pas conservés.
       <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a>.</li>
@@ -146,6 +147,8 @@ toute page web :</p>
   <li><b>« 🎣 Ça mord en ce moment ? »</b> – votre réponse (« 👍 Ça mord » / « 👎 Ça ne mord pas »), le plan d’eau, l’heure et votre identifiant anonyme, sans position et sans nom. Les autres ne voient que le nombre de réponses des 3 dernières heures. Un nouvel appui retire votre réponse.</li>
   <li><b>« 🛣️ Comment y aller »</b> – votre réponse sur la route jusqu’à l’eau (goudronnée, chemin de terre, 4x4 uniquement ou à pied), s’il y a où se garer et la durée de marche, le plan d’eau, l’heure et votre identifiant anonyme, sans position, sans nom et sans texte libre. Les autres ne voient que le résumé. Vous pouvez modifier ou supprimer votre réponse à tout moment.</li>
   <li><b>Firebase Cloud Messaging (Google) – « 🔔 Me prévenir quand un ami prend un poisson »</b> – seulement tant que vous êtes dans un groupe : l’identifiant de notification du téléphone (jeton FCM), votre identifiant anonyme, la langue de l’appli et les groupes que vous avez mis en sourdine. Lors d’une nouvelle prise dans le groupe, la fonction cloud envoie une notification aux téléphones des autres membres (espèce, poids, plan d’eau, nom de l’auteur et du groupe). L’enregistrement est supprimé quand vous quittez tous les groupes ou supprimez votre compte.</li>
+  <li><b>Firebase Cloud Messaging (Google) – « 💬 Nouveautés des plans d’eau favoris »</b> – seulement si vous l’activez (☰ Plus → 🔔 Notifications) : l’identifiant de notification du téléphone (jeton FCM), votre identifiant anonyme, la langue de l’application et la liste de vos plans d’eau favoris (leurs identifiants seulement). Lors d’un nouveau commentaire ou d’une nouvelle photo d’un tel plan d’eau, la fonction cloud envoie une notification (le plan d’eau, le nom de l’auteur et le début du commentaire). L’enregistrement est supprimé dès que vous désactivez la notification ou supprimez votre compte.</li>
+  <li><b>« 👤 Pêcheurs ici maintenant »</b> – quand vous ouvrez « 🎣 Je suis au bord de l’eau » : le plan d’eau, votre identifiant anonyme et jusqu’à quand la présence est valable (jusqu’à « Je suis rentré », 6 heures au plus), sans position et sans nom. Les autres ne voient que le nombre de pêcheurs sur le plan d’eau.</li>
   <li><b>« 🔍 Reconnaître le poisson » (Google Gemini)</b> – seulement quand vous touchez le bouton : la photo de la prise (réduite à 1024 pixels) passe par la fonction cloud de l’appli (Google Cloud, Belgique) vers le modèle Gemini de Google Cloud (Vertex AI), qui renvoie l’espèce. La photo n’est pas stockée sur le serveur de l’appli, et Google ne l’utilise pas pour entraîner ses modèles. Pour la limite de 15 reconnaissances par jour, un compteur avec votre identifiant anonyme et la date est conservé. <a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Données dans Vertex AI</a>.</li>
   <li><b>Firebase Crashlytics (Google)</b> – seulement si l’appli plante : détails techniques de l’erreur (l’endroit dans le code, modèle du téléphone, version d’Android et de l’appli) et un identifiant d’installation anonyme. Ni nom, ni e-mail, ni position, ni photos, ni commentaires. Conservé jusqu’à 90 jours et utilisé uniquement pour corriger les bugs. <a href="https://firebase.google.com/support/privacy">Confidentialité Firebase</a>.</li>
   <li><b>Appli de navigation</b> (par ex. Google Maps) – avec « Itinéraire », elle reçoit les coordonnées du plan d’eau.</li>

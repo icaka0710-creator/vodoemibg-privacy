@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Gizlilik Politikası – “Vodoemi BG”</h1>
-<p class="muted">1 Aralık 2026’dan itibaren geçerlidir.</p>
+<p class="muted">14 Aralık 2026’dan itibaren geçerlidir.</p>
 <p class="muted"><a href="index.html">Български</a> · <a href="en.html">English</a> · <a href="ro.html">Română</a> · <a href="de.html">Deutsch</a> · <a href="fr.html">Français</a> · <a href="ru.html">Русский</a> · <b>Türkçe</b></p>
 
 <p>“Vodoemi BG”, balıkçılar için ücretsiz bir uygulamadır – Bulgaristan sularının haritası, balık türleri, yol tarifi, yorumlar
@@ -132,6 +132,7 @@ cihazın IP adresini alır:</p>
   <li><b>Google Haberler (news.google.com)</b> – “Ana sayfa”daki balıkçılık haber başlıkları; yalnızca arama
       isteğini (ve IP adresinizi) alır, sizinle ilgili veri almaz. Makaleler yayıncıların sitelerinde açılır.</li>
   <li><b>Vikipedi / Wikimedia Commons</b> – balık türlerinin ve suların fotoğrafları.</li>
+  <li><b>EOX (tiles.maps.eox.at)</b> – fotoğraf olmadığında suyun uydu görünümü (Sentinel-2 cloudless 2016); yalnızca gereken harita karolarını (suyun çevresi) alır, sizinle ilgili veri almaz.</li>
   <li><b>Google Haritalar (Places API)</b> – yalnızca “📍 Yakınımdaki sular”da “🔎 Google Haritalar'dan daha fazla mağaza”a dokunduğunuzda: arama
       alanı (yaklaşık konumunuz ve yarıçap) balıkçılık dükkânlarını bulmak için gönderilir. Sonuçlar saklanmaz.
       <a href="https://policies.google.com/privacy">Google gizlilik politikası</a>.</li>
@@ -146,6 +147,8 @@ cihazın IP adresini alır:</p>
   <li><b>“🎣 Şu an vuruyor mu?”</b> – yanıtınız (“👍 Vuruyor” / “👎 Vurmuyor”), su, saat ve anonim tanımlayıcınız; konum ve ad olmadan. Diğerleri yalnızca son 3 saatteki yanıt sayısını görür. Tekrar dokunmak yanıtınızı kaldırır.</li>
   <li><b>“🛣️ Nasıl gidilir”</b> – suya giden yol hakkındaki cevabınız (asfalt, toprak yol, sadece arazi aracı veya yürüyerek), park yeri olup olmadığı ve ne kadar yürüneceği, su kaynağı, saat ve anonim kimliğiniz; konum, ad ve serbest metin olmadan. Diğerleri yalnızca özeti görür. Cevabınızı istediğiniz zaman değiştirebilir veya silebilirsiniz.</li>
   <li><b>Firebase Cloud Messaging (Google) – “🔔 Bir arkadaş balık tutunca bildir”</b> – yalnızca bir gruptayken: telefonun bildirim tanımlayıcısı (FCM token), anonim tanımlayıcınız, uygulama dili ve sessize aldığınız gruplar. Grupta yeni bir av olduğunda bulut işlevi diğer üyelerin telefonlarına bildirim gönderir (tür, ağırlık, su, yazarın ve grubun adı). Kayıt, tüm gruplardan ayrıldığınızda veya hesabınızı sildiğinizde kaldırılır.</li>
+  <li><b>Firebase Cloud Messaging (Google) – “💬 Favori sulardan yenilikler”</b> – yalnızca açarsanız (☰ Diğer → 🔔 Bildirimler): telefonun bildirim tanımlayıcısı (FCM jetonu), anonim tanımlayıcınız, uygulama dili ve favori sularınızın listesi (yalnızca tanımlayıcıları). Böyle bir sudan yeni yorum veya fotoğraf geldiğinde bulut işlevi bildirim gönderir (su, yazarın adı ve yorumun başı). Bildirimi kapattığınızda veya hesabınızı sildiğinizde kayıt silinir.</li>
+  <li><b>“👤 Şu an buradaki balıkçılar”</b> – “🎣 Sudayım” ekranını açtığınızda: su, anonim tanımlayıcınız ve girişin ne zamana kadar geçerli olduğu (“Eve döndüm”e kadar, en fazla 6 saat); konum ve ad olmadan. Diğerleri yalnızca sudaki balıkçı sayısını görür.</li>
   <li><b>“🔍 Balığı tanı” (Google Gemini)</b> – yalnızca düğmeye dokunduğunuzda: av fotoğrafı (1024 piksele küçültülmüş) uygulamanın bulut işlevi (Google Cloud, Belçika) üzerinden Google Cloud’daki (Vertex AI) Gemini modeline gider ve model balık türünü döndürür. Fotoğraf uygulamanın sunucusunda saklanmaz ve Google onu modellerini eğitmek için kullanmaz. Günde 15 tanıma sınırı için anonim tanımlayıcınızı ve tarihi içeren bir sayaç tutulur. <a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Vertex AI’daki veriler</a>.</li>
   <li><b>Firebase Crashlytics (Google)</b> – yalnızca uygulama çökerse: hatanın teknik ayrıntıları (koddaki yer, telefon modeli, Android ve uygulama sürümü) ve anonim bir kurulum tanımlayıcısı. Ad, e-posta, konum, fotoğraf veya yorum yok. 90 güne kadar saklanır ve yalnızca hataları düzeltmek için kullanılır. <a href="https://firebase.google.com/support/privacy">Firebase gizliliği</a>.</li>
   <li><b>Navigasyon uygulaması</b> (örn. Google Haritalar) – “Yol tarifi” ile suyun koordinatlarını alır.</li>
