@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Изтеглете „Водоеми БГ“</title>
+<meta name="description" content="Безплатно приложение за рибари в България – карта на водоемите, рибата, забраните и условията за риболов.">
+<style>
+  :root { --accent: #0b6e8a; --bg: #fff; --fg: #1b1b1b; --muted: #666; --box: #eef7fa; }
+  @media (prefers-color-scheme: dark) { :root { --accent: #7cc7dd; --bg: #121212; --fg: #e6e6e6; --muted: #aaa; --box: #17282e; } }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.5; color: var(--fg);
+         background: var(--bg); margin: 0 auto; max-width: 560px; padding: 16px; }
+  h1 { font-size: 1.45em; color: var(--accent); margin: 0.4em 0 0.2em; }
+  h2 { font-size: 1.1em; margin: 1.4em 0 0.3em; }
+  .card { background: var(--box); border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 8px; margin: 14px 0; }
+  .btn { display: block; text-align: center; text-decoration: none; padding: 14px; border-radius: 24px; margin: 10px 0 4px;
+         font-weight: 600; font-size: 1.1em; background: var(--accent); color: var(--bg); }
+  .muted { color: var(--muted); font-size: 0.9em; }
+  ol { padding-left: 1.3em; } li { margin: 4px 0; }
+  .qr { text-align: center; margin: 18px 0; }
+  .qr svg { width: 200px; height: 200px; border-radius: 8px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>📲 <span data-bg="Изтеглете „Водоеми БГ“" data-en="Get Vodoemi BG">Изтеглете „Водоеми БГ“</span></h1>
+<p data-bg="Безплатно приложение за рибари – карта на водоемите в България, оценка на условията, забрани на ИАРА, дневник на улова и групи с приятели. Без реклами."
+   data-en="A free app for anglers – a map of Bulgaria's waters, fishing conditions, closed seasons, a catch log and groups with friends. No ads.">
+  Безплатно приложение за рибари – карта на водоемите в България, оценка на условията, забрани на ИАРА, дневник на улова и групи с приятели. Без реклами.</p>
+
+<a class="btn" id="dl" href="https://github.com/icaka0710-creator/vodoemibg-data/releases/latest" data-bg="⬇️ Изтегли за Android" data-en="⬇️ Download for Android">⬇️ Изтегли за Android</a>
+<p class="muted" id="ver" data-bg="Последната версия · Android 7 или по-нов" data-en="Latest version · Android 7 or newer">Последната версия · Android 7 или по-нов</p>
+
+<div class="qr hidden" id="qr">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45" shape-rendering="crispEdges" role="img" aria-label="QR"><rect width="45" height="45" fill="#fff"/><path fill="#000" d="M4 4h7v1h-7zM12 4h3v1h-3zM17 4h2v1h-2zM21 4h2v1h-2zM24 4h2v1h-2zM28 4h1v1h-1zM32 4h1v1h-1zM34 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h3v1h-3zM17 5h3v1h-3zM21 5h1v1h-1zM23 5h3v1h-3zM27 5h1v1h-1zM30 5h1v1h-1zM34 5h1v1h-1zM40 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h3v1h-3zM17 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h4v1h-4zM34 6h1v1h-1zM36 6h3v1h-3zM40 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM16 7h1v1h-1zM18 7h1v1h-1zM20 7h2v1h-2zM23 7h1v1h-1zM27 7h1v1h-1zM29 7h1v1h-1zM32 7h1v1h-1zM34 7h1v1h-1zM36 7h3v1h-3zM40 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h2v1h-2zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM25 8h1v1h-1zM28 8h2v1h-2zM31 8h1v1h-1zM34 8h1v1h-1zM36 8h3v1h-3zM40 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h2v1h-2zM16 9h1v1h-1zM18 9h1v1h-1zM23 9h1v1h-1zM25 9h1v1h-1zM28 9h3v1h-3zM34 9h1v1h-1zM40 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h7v1h-7zM12 11h1v1h-1zM14 11h4v1h-4zM19 11h1v1h-1zM21 11h3v1h-3zM25 11h1v1h-1zM28 11h1v1h-1zM30 11h3v1h-3zM4 12h1v1h-1zM6 12h2v1h-2zM9 12h3v1h-3zM14 12h2v1h-2zM20 12h1v1h-1zM24 12h1v1h-1zM27 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM34 12h1v1h-1zM37 12h1v1h-1zM39 12h2v1h-2zM5 13h5v1h-5zM11 13h1v1h-1zM15 13h2v1h-2zM19 13h3v1h-3zM27 13h1v1h-1zM32 13h1v1h-1zM35 13h1v1h-1zM39 13h1v1h-1zM4 14h1v1h-1zM6 14h2v1h-2zM10 14h1v1h-1zM12 14h3v1h-3zM18 14h2v1h-2zM22 14h1v1h-1zM25 14h4v1h-4zM30 14h1v1h-1zM32 14h7v1h-7zM5 15h2v1h-2zM8 15h2v1h-2zM12 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM22 15h2v1h-2zM26 15h1v1h-1zM28 15h2v1h-2zM31 15h1v1h-1zM33 15h1v1h-1zM35 15h1v1h-1zM38 15h1v1h-1zM4 16h1v1h-1zM7 16h4v1h-4zM12 16h3v1h-3zM21 16h2v1h-2zM26 16h4v1h-4zM31 16h4v1h-4zM36 16h5v1h-5zM4 17h2v1h-2zM8 17h1v1h-1zM13 17h1v1h-1zM15 17h2v1h-2zM18 17h3v1h-3zM23 17h2v1h-2zM28 17h4v1h-4zM33 17h5v1h-5zM39 17h2v1h-2zM5 18h11v1h-11zM18 18h1v1h-1zM21 18h3v1h-3zM26 18h1v1h-1zM30 18h1v1h-1zM32 18h1v1h-1zM36 18h1v1h-1zM38 18h2v1h-2zM8 19h2v1h-2zM12 19h1v1h-1zM14 19h3v1h-3zM18 19h6v1h-6zM25 19h2v1h-2zM30 19h2v1h-2zM33 19h1v1h-1zM35 19h2v1h-2zM6 20h7v1h-7zM14 20h3v1h-3zM20 20h3v1h-3zM24 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM32 20h1v1h-1zM37 20h3v1h-3zM5 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM13 21h3v1h-3zM20 21h2v1h-2zM23 21h2v1h-2zM27 21h2v1h-2zM31 21h1v1h-1zM33 21h2v1h-2zM37 21h1v1h-1zM39 21h2v1h-2zM4 22h2v1h-2zM10 22h2v1h-2zM14 22h1v1h-1zM16 22h1v1h-1zM18 22h4v1h-4zM23 22h1v1h-1zM26 22h1v1h-1zM28 22h1v1h-1zM30 22h3v1h-3zM34 22h1v1h-1zM36 22h1v1h-1zM39 22h2v1h-2zM4 23h2v1h-2zM7 23h2v1h-2zM11 23h4v1h-4zM16 23h3v1h-3zM21 23h3v1h-3zM26 23h3v1h-3zM31 23h2v1h-2zM34 23h4v1h-4zM39 23h1v1h-1zM4 24h2v1h-2zM7 24h2v1h-2zM10 24h2v1h-2zM14 24h4v1h-4zM20 24h3v1h-3zM25 24h1v1h-1zM28 24h1v1h-1zM30 24h2v1h-2zM33 24h1v1h-1zM35 24h3v1h-3zM40 24h1v1h-1zM4 25h1v1h-1zM12 25h4v1h-4zM17 25h2v1h-2zM20 25h1v1h-1zM23 25h2v1h-2zM27 25h1v1h-1zM37 25h1v1h-1zM4 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM12 26h3v1h-3zM16 26h3v1h-3zM20 26h2v1h-2zM25 26h4v1h-4zM30 26h1v1h-1zM32 26h4v1h-4zM4 27h1v1h-1zM6 27h2v1h-2zM9 27h1v1h-1zM11 27h4v1h-4zM19 27h1v1h-1zM22 27h5v1h-5zM29 27h2v1h-2zM32 27h2v1h-2zM36 27h4v1h-4zM4 28h2v1h-2zM7 28h2v1h-2zM10 28h1v1h-1zM12 28h2v1h-2zM16 28h3v1h-3zM22 28h1v1h-1zM24 28h3v1h-3zM29 28h3v1h-3zM34 28h3v1h-3zM38 28h1v1h-1zM5 29h2v1h-2zM8 29h1v1h-1zM14 29h2v1h-2zM20 29h3v1h-3zM24 29h2v1h-2zM28 29h1v1h-1zM30 29h7v1h-7zM39 29h2v1h-2zM5 30h2v1h-2zM9 30h2v1h-2zM12 30h1v1h-1zM14 30h2v1h-2zM17 30h8v1h-8zM26 30h1v1h-1zM32 30h1v1h-1zM38 30h2v1h-2zM4 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM12 31h2v1h-2zM15 31h1v1h-1zM20 31h1v1h-1zM22 31h1v1h-1zM25 31h2v1h-2zM28 31h1v1h-1zM30 31h5v1h-5zM36 31h1v1h-1zM39 31h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM13 32h2v1h-2zM17 32h3v1h-3zM22 32h1v1h-1zM25 32h2v1h-2zM29 32h1v1h-1zM32 32h8v1h-8zM12 33h1v1h-1zM15 33h1v1h-1zM17 33h3v1h-3zM21 33h1v1h-1zM24 33h1v1h-1zM27 33h4v1h-4zM32 33h1v1h-1zM36 33h1v1h-1zM38 33h1v1h-1zM40 33h1v1h-1zM4 34h7v1h-7zM12 34h1v1h-1zM14 34h2v1h-2zM19 34h1v1h-1zM21 34h1v1h-1zM25 34h1v1h-1zM30 34h1v1h-1zM32 34h1v1h-1zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h3v1h-3zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h1v1h-1zM14 35h1v1h-1zM20 35h1v1h-1zM24 35h1v1h-1zM26 35h3v1h-3zM30 35h3v1h-3zM36 35h1v1h-1zM4 36h1v1h-1zM6 36h3v1h-3zM10 36h1v1h-1zM13 36h1v1h-1zM16 36h2v1h-2zM22 36h1v1h-1zM26 36h1v1h-1zM32 36h6v1h-6zM39 36h2v1h-2zM4 37h1v1h-1zM6 37h3v1h-3zM10 37h1v1h-1zM12 37h1v1h-1zM18 37h2v1h-2zM21 37h2v1h-2zM24 37h4v1h-4zM32 37h3v1h-3zM36 37h2v1h-2zM40 37h1v1h-1zM4 38h1v1h-1zM6 38h3v1h-3zM10 38h1v1h-1zM12 38h1v1h-1zM14 38h2v1h-2zM17 38h2v1h-2zM20 38h1v1h-1zM22 38h3v1h-3zM26 38h2v1h-2zM29 38h2v1h-2zM32 38h3v1h-3zM36 38h1v1h-1zM38 38h1v1h-1zM4 39h1v1h-1zM10 39h1v1h-1zM15 39h3v1h-3zM20 39h1v1h-1zM22 39h1v1h-1zM24 39h1v1h-1zM26 39h4v1h-4zM33 39h6v1h-6zM4 40h7v1h-7zM12 40h1v1h-1zM17 40h3v1h-3zM21 40h1v1h-1zM23 40h1v1h-1zM26 40h5v1h-5zM33 40h1v1h-1zM36 40h5v1h-5z"/></svg>
+  <p class="muted" data-bg="На компютър сте? Сканирайте кода с камерата на телефона." data-en="On a computer? Scan the code with your phone's camera.">На компютър сте? Сканирайте кода с камерата на телефона.</p>
+</div>
+
+<h2 data-bg="Как се инсталира" data-en="How to install">Как се инсталира</h2>
+<ol>
+  <li data-bg="Натиснете „Изтегли“. Ако браузърът предупреди, че файлът може да е опасен, изберете „Изтегляне въпреки това“ – така прави за всеки APK файл извън Google Play." data-en="Tap “Download”. If the browser warns that the file might be harmful, choose “Download anyway” – it does that for every APK file from outside Google Play.">Натиснете „Изтегли“. Ако браузърът предупреди, че файлът може да е опасен, изберете „Изтегляне въпреки това“ – така прави за всеки APK файл извън Google Play.</li>
+  <li data-bg="Отворете изтегления файл от известието или от „Изтегляния“." data-en="Open the downloaded file from the notification or from “Downloads”.">Отворете изтегления файл от известието или от „Изтегляния“.</li>
+  <li data-bg="Ако телефонът попита, разрешете „Инсталиране от този източник“ за браузъра и се върнете назад." data-en="If the phone asks, allow “Install from this source” for the browser and go back.">Ако телефонът попита, разрешете „Инсталиране от този източник“ за браузъра и се върнете назад.</li>
+  <li data-bg="Натиснете „Инсталиране“. Готово!" data-en="Tap “Install”. Done!">Натиснете „Инсталиране“. Готово!</li>
+</ol>
+
+<div class="card">
+  <b data-bg="Нова версия?" data-en="A new version?">Нова версия?</b>
+  <span data-bg="Приложението само ще ви каже. Изтеглете файла по същия начин и го отворете – дневникът, любимите и настройките остават."
+        data-en="The app will tell you itself. Download the file the same way and open it – your log, favourites and settings stay.">
+    Приложението само ще ви каже. Изтеглете файла по същия начин и го отворете – дневникът, любимите и настройките остават.</span>
+</div>
+
+<p class="muted"><a href="index.html" data-bg="Политика за поверителност" data-en="Privacy policy">Политика за поверителност</a></p>
+
+<script>
+(function () {
+  var en = !/^bg\b/i.test(navigator.language || 'bg');
+  document.documentElement.lang = en ? 'en' : 'bg';
+  document.querySelectorAll('[data-bg]').forEach(function (el) { el.textContent = el.getAttribute(en ? 'data-en' : 'data-bg'); });
+  if (en) document.title = 'Get Vodoemi BG';
+  // QR кодът е за компютър – на телефона е излишен
+  if (!/Android|iPhone|iPad/i.test(navigator.userAgent)) document.getElementById('qr').classList.remove('hidden');
+  // Точната последна версия и прекият линк към файла; без тях остава страницата с изтеглянията
+  fetch('https://raw.githubusercontent.com/icaka0710-creator/vodoemibg-data/main/app-version.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (v) {
+      if (!v || !/^\d+\.\d+\.\d+$/.test(v.version) || !/^https:\/\/github\.com\/icaka0710-creator\//.test(v.url)) return;
+      document.getElementById('dl').href = v.url;
+      document.getElementById('ver').textContent = (en ? 'Version ' : 'Версия ') + v.version + (en ? ' · Android 7 or newer' : ' · Android 7 или по-нов');
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
